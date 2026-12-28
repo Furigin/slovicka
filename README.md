@@ -1,3 +1,11 @@
+<a href="https://furigin.github.io/slovicka/"><img src=".github/cover.png" width="100%" alt="Slovíčka: a window says Out of memory, the word was here yesterday, next to it a flashcard"></a>
+
+Slovak flashcards with spaced repetition. Four training modes, Anki deck import, statistics, a drill for verb forms and cases. Works offline, no framework and no build step.
+
+**[Open the app](https://furigin.github.io/slovicka/)**
+
+---
+
 # Slovíčka
 
 PWA для изучения словацкого — аналог Anki, заточенный под iPhone: интервальное повторение (SM-2),
